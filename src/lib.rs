@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-api: API endpoint model.
 //!
 //! Real implementation: endpoints, requests, validation.

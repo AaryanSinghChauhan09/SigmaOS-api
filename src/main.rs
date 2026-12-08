@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-api — CLI over the Api entity store.
 //!
 //! Commands per entity (endpoint (Endpoint), request (Request)):
