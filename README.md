@@ -1,6 +1,6 @@
 # SigmaOS-api
 
-No GitHub description is set; component scope remains unclassified.
+API endpoint model.
 
 - **Category:** Web Services
 - **Engine:** api_framework
