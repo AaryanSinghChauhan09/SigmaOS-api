@@ -1,6 +1,6 @@
 # SigmaOS-api Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+API endpoint model
 
 ## Component contract
 
