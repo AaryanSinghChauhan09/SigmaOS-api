@@ -7,7 +7,7 @@ description = "API endpoint model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-api"]
 depends_on = []
 
 [maturity]
