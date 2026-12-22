@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** API endpoint model.
+- **Description:** API endpoint model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-api` · Version `0.1.0` · Kind `api_framework` · Category `Web Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
