@@ -4,7 +4,7 @@ API endpoint model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-api`
 - **Maturity:** Implemented
 - **Language:** rust
 
